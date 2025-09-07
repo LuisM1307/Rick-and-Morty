@@ -1,0 +1,32 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 248, 248);
+    color: rgba(22, 22, 21, 0.837);
+    border-radius: 20px;    
+    box-shadow: 0 2px 3px black;
+    transition: transform 1.0ms ease-in ;
+  
+}
+#contenedor{
+    display: grid;
+    grid-template-columns: repeat(3,1fr) ;
+    gap: 30px;
+    margin: 10px;
+}
+.card img{
+    max-width: 200px;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.card2{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+}
